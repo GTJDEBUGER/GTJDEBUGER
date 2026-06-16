@@ -1,2 +1,19 @@
-<img width="2303" height="979" alt="HeroImage" src="https://github.com/user-attachments/assets/521161a8-ef95-4046-8cfb-9ff00b80a399" />
-Hi, I'm a game developer, glad you checking out my work! I'm actively learning a wide range of game development technologies, with a focus on game engines, computer graphics, and physics simulation.
+<div align="center">
+  <img width="100%" alt="HeroImage" src="https://github.com/user-attachments/assets/04807688-be45-4524-98ea-dbd3ccfadce4" />
+</div>
+
+# Hi there, I'm Tianji Gao!
+
+**Game Developer | Graphic Programmer**
+
+Thanks for stopping by my GitHub! I'm a passionate game developer actively exploring a wide range of game development technologies. I thrive on discovering and applying innovative techniques to craft truly unique gaming experiences, with a primary focus on Game Engines, Computer Graphics, and Physics Simulation.
+
+### My Recent Projects
+* **[Custom C++ Game Engine]():** A custom C++ game engine.
+* **[Net Chess 3D]():** A chess game with network match.
+* **[Doomenstein]():** A DOOM style FPS game.
+
+### Let's Connect!
+* **Portfolio:**[GTJ Blog](https://gaotianji.site)
+* **LinkedIn:**[Tianji Gao](www.linkedin.com/in/tianjigao)
+* **Email:** tianjig@smu.edu
