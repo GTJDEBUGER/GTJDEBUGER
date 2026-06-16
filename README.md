@@ -14,6 +14,6 @@ Thanks for stopping by my GitHub! I'm a passionate game developer actively explo
 * **[Doomenstein]():** A DOOM style FPS game.
 
 ### Let's Connect!
-* **Portfolio:**[GTJ Blog](https://gaotianji.site)
-* **LinkedIn:**[Tianji Gao](www.linkedin.com/in/tianjigao)
+* **Portfolio:** [GTJ Blog](https://gaotianji.site)
+* **LinkedIn:** [Tianji Gao](https://www.linkedin.com/in/tianjigao)
 * **Email:** tianjig@smu.edu
