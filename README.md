@@ -4,7 +4,7 @@
 
 # Hi there, I'm Tianji Gao!
 
-**Game Developer | Graphics Programmer**
+**Game Developer | Graphics Programmer | Engine Programmer**
 
 Thanks for stopping by! I'm an interest-driven game developer and researcher, actively exploring a wide spectrum of game technologies. I thrive on discovering and applying innovative techniques to craft truly unique experiences, with my primary research focusing on **Game Engines**, **Computer Graphics**, and **Physics Simulation**.
 
